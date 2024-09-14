@@ -1,13 +1,11 @@
 ---
 
-## 📫 Контакти
-
-Якщо у вас є питання, пропозиції або виникли проблеми, пов’язані з **Flex OS**, звертайтеся через наступні канали:
-
-- **GitHub Issues**: [Створити запит](https://github.com/BroPetro/flex-os/issues)
-- **Електронна пошта**: grigorenkopetro546@gmail.com
-
+## ВІТАЄМО ВАС НА FLEX OS WIKI 
 
 ---
 
-Зроблено з ❤️ спільнотою **Flex OS**.
+FLEX OS це проєкт для всіх 😀!Кожен може переробити його під свою ос !👍🏼
+
+
+- **Проєкт FLEX OS**: [FLEX OS](https://github.com/BroPetro/FLEX-OS)
+- **Електронна пошта**: petro.hryhorenko@gmail.com
